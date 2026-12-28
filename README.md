@@ -1,4 +1,3 @@
-[Doc addressing my regiment blacklist](https://docs.google.com/document/d/17ONJ4kjqIirRvSiJfG8rcgYWvT5sdbS98PyHiPjntas/edit?tab=t.0)
 <p align="center">
   <a href="https://theo6sessed.straw.page/">
   <img src="https://i.postimg.cc/ncy23ng1/Untitled9-20261217093545.png" alt="Alt Text" width="300">
